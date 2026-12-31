@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { AstronomicalConditions, DarkSkyZone } from '../types';
-import { dateShort, directionsUrl, skyWords } from '../format';
+import { certification, dateShort, directionsUrl, skyWords } from '../format';
 
 interface PlacesProps {
   date: string;
@@ -39,14 +39,17 @@ export const Places: React.FC<PlacesProps> = ({ date, places, conditions, bestPl
                 background: 'none', border: 0, textAlign: 'left', cursor: 'pointer', fontSize: 16, color,
               }}
             >
-              <span style={{ flex: 1, minWidth: 0 }}>{place.name}</span>
+              <span style={{ flex: 1, minWidth: 0 }}>
+                {place.name}
+                <span className="muted" style={{ display: 'block', marginTop: 2, fontSize: 13 }}>{certification(place.designation_type).short}</span>
+              </span>
               <span className="muted" style={{ fontSize: 14 }}>{Math.round(place.distance_miles)} mi</span>
               <span style={{ width: 36, textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>{score ?? '–'}</span>
             </button>
             {isOpen && (
               <div id={panelId} style={{ padding: '0 52px 24px 0' }}>
                 <p style={{ margin: 0, fontSize: 14 }}>
-                  {place.designation_type} · Bortle {place.bortle_scale}, {skyWords(place.bortle_scale)}
+                  {certification(place.designation_type).about} Bortle {place.bortle_scale}, {skyWords(place.bortle_scale)}.
                 </p>
                 <p className={`muted${full ? '' : ' clamp-3'}`} style={{ margin: '10px 0 0', fontSize: 14, lineHeight: 1.6 }}>
                   {place.description}

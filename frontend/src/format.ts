@@ -100,3 +100,19 @@ export const calendarUrl = (night: string, c: AstronomicalConditions, place: Dar
   });
   return `https://calendar.google.com/calendar/render?${params.toString()}`;
 };
+
+/** DarkSky International's certifications: a short name for lists, and what each one means. */
+const CERTIFICATIONS: [match: string, short: string, about: string][] = [
+  ['Park and Community', 'Dark Sky Park and Community', 'Protected land and the towns on it, both certified for good lighting.'],
+  ['Park', 'Dark Sky Park', 'Protected land with good outdoor lighting and night sky programs.'],
+  ['Community', 'Dark Sky Community', 'A town with strong lighting rules. Head for its edges for the darkest view.'],
+  ['Reserve', 'Dark Sky Reserve', 'A dark core, with rules across the populated land around it to keep it that way.'],
+  ['Sanctuary', 'Dark Sky Sanctuary', 'Among the most remote and darkest places in the world.'],
+  ['Urban', 'Urban Night Sky Place', 'A place for the night sky in or near a city, so expect some glow.'],
+  ['Lodging', 'Dark Sky Lodging', 'A place to stay with approved lighting. The sky is mainly for guests.'],
+];
+
+export const certification = (designation: string): { short: string; about: string } => {
+  const found = CERTIFICATIONS.find(([match]) => designation.includes(match));
+  return found ? { short: found[1], about: found[2] } : { short: designation, about: '' };
+};

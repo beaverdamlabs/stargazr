@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { AstronomicalConditions, DarkSkyZone } from '../types';
-import { dateLong, directionsUrl, formatIsoHour, formatTime, qualityWord, skyWords, windowText } from '../format';
+import { certification, dateLong, directionsUrl, formatIsoHour, formatTime, qualityWord, skyWords, windowText } from '../format';
 
 interface NightPageProps {
   date: string;
@@ -136,8 +136,9 @@ export const NightPage: React.FC<NightPageProps> = ({ date, place, conditions: c
         <p className="muted" style={{ margin: 0, fontSize: 13 }}>About the place</p>
         <h2 id="about-title" style={{ margin: '12px 0 0', fontSize: 24, fontWeight: 500, letterSpacing: '-0.01em' }}>{place.name}</h2>
         <p style={{ margin: '6px 0 0', fontSize: 15 }}>
-          {place.designation_type} · Bortle {place.bortle_scale}, {skyWords(place.bortle_scale)}
+          {certification(place.designation_type).short} · Bortle {place.bortle_scale}, {skyWords(place.bortle_scale)}
         </p>
+        <p style={{ margin: '6px 0 0', fontSize: 15 }}>{certification(place.designation_type).about}</p>
         <p className="muted" style={{ margin: '16px 0 0', maxWidth: 600, fontSize: 15, lineHeight: 1.65 }}>{place.description}</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px 24px', marginTop: 8, fontSize: 15 }}>
           <a className="link" href={directionsUrl(place)} target="_blank" rel="noopener noreferrer">Directions</a>

@@ -22,8 +22,9 @@ const shortNote = (note: string): string | null => {
 
 export const Answer: React.FC<AnswerProps> = ({ lead, date, place, conditions: c, onHourByHour }) => {
   const score = Math.round(c.night_score);
+  const quality = qualityWord(score);
   const detail = [
-    `A ${qualityWord(score)} night, ${score} out of 100.`,
+    `${quality === 'excellent' ? 'An' : 'A'} ${quality} night, ${score} out of 100.`,
     c.weather_available && c.weather ? `${c.weather.cloud_cover}% cloud overnight.` : '',
     `The moon is ${Math.round(c.moon_illumination)}% lit.`,
   ].filter(Boolean).join(' ');
