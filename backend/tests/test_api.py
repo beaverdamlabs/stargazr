@@ -186,3 +186,27 @@ def test_unusable_supplied_forecasts_never_break_the_outlook(client, no_forecast
     assert response.status_code == status
     if status == 200:
         assert response.json()["nights"][1]["weather_available"] is False
+
+
+CERTIFICATIONS = {
+    "International Dark Sky Park", "International Dark Sky Community", "International Dark Sky Reserve",
+    "International Dark Sky Sanctuary", "Urban Night Sky Place", "DarkSky Approved Lodging",
+    "International Dark Sky Park and Community",
+}
+
+
+def test_every_place_is_listed_once_with_a_known_certification():
+    names = [z["name"] for z in main.DARK_SKY_ZONES]
+    assert len(names) == len(set(names))
+    assert {z["designation_type"] for z in main.DARK_SKY_ZONES} <= CERTIFICATIONS
+
+
+@pytest.mark.parametrize("name, latitude, longitude", [
+    ("Death Valley National Park", 36.2, -116.8), ("Grand Canyon National Park", 36.1, -112.1),
+    ("Big Bend National Park", 29.25, -103.25), ("Bee Cave", 30.3, -97.95),
+    ("Mayo Dark Sky Park", 54.0, -9.8), ("Aotea Great Barrier Island", -36.2, 175.4),
+    ("Pic du Midi", 42.94, 0.14),
+])
+def test_places_are_where_they_should_be(name, latitude, longitude):
+    zone = next(z for z in main.DARK_SKY_ZONES if z["name"] == name)
+    assert abs(zone["latitude"] - latitude) < 0.3 and abs(zone["longitude"] - longitude) < 0.3
