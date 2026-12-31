@@ -3,7 +3,7 @@ import json
 import logging
 import os
 from datetime import datetime, time, timedelta, timezone
-from typing import Annotated, Dict, List, Optional
+from typing import Annotated, Awaitable, Dict, List, Optional
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, Request
@@ -291,22 +291,22 @@ def build_conditions(astro: NightAstronomy, score: NightScore, bortle: int,
 
 
 async def forecast_nights(latitude: float, longitude: float, nights: int, bortle: int,
-                          now: Optional[datetime] = None, supplied: Optional[weather.Forecast] = None):
+                          now: Optional[datetime] = None, forecast: Optional[Awaitable[Optional[weather.Forecast]]] = None):
     """[(astronomy, score)] for the next `nights` nights at a site, starting tonight.
 
-    `supplied` is the forecast to use if the server can't get its own.
+    `forecast` is the site's forecast if it's already on its way.
     """
     now = now or datetime.now(timezone.utc)
     tz = timezone_for(latitude, longitude)
     first = night_date_for(now, tz)
 
-    forecast_task = asyncio.create_task(weather.get_forecast(latitude, longitude))
+    forecast_task = asyncio.ensure_future(forecast or weather.get_forecast(latitude, longitude))
     # The sun and moon sampling is CPU work; keep it off the event loop.
     astros = await asyncio.to_thread(
         lambda: [compute_night(latitude, longitude, first + timedelta(days=i), tz) for i in range(nights)]
     )
-    forecast = await forecast_task or supplied
-    return [(astro, score_night(astro, forecast, bortle, now=now)) for astro in astros]
+    hours = await forecast_task
+    return [(astro, score_night(astro, hours, bortle, now=now)) for astro in astros]
 
 
 # ---- Endpoints ----
@@ -392,9 +392,14 @@ async def get_outlook(request: Request, location: OutlookInput, places: int = 6,
         except (ValueError, KeyError, TypeError):
             return None
 
+    forecasts_task = asyncio.create_task(weather.get_forecasts([(z.latitude, z.longitude) for z in zones]))
+
+    async def forecast_for(i: int) -> Optional[weather.Forecast]:
+        return (await forecasts_task)[i] or supplied(i)
+
     async def place_nights(i: int, zone: DarkSkyZone):
         nights = await forecast_nights(zone.latitude, zone.longitude, days, zone.bortle_scale,
-                                       supplied=supplied(i))
+                                       forecast=forecast_for(i))
         source = f"Dark Sky Zone: {zone.name}"
         return {astro.night_date.isoformat(): build_conditions(astro, score, zone.bortle_scale, False, source)
                 for astro, score in nights}

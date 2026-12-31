@@ -83,3 +83,32 @@ def test_refusal_is_reported_and_backed_off(monkeypatch):
     s = weather.status()
     assert s["ok"] is False and s["backing_off"]
     assert "HTTP 429: Daily API request limit exceeded." in s["last_error"]
+
+
+def test_several_places_share_one_request_and_only_missing_ones_are_asked_for():
+    with respx.mock:
+        route = respx.get(weather.OPEN_METEO_URL).mock(side_effect=[
+            httpx.Response(200, json=sample_response()),
+            httpx.Response(200, json=[{**sample_response(), "timezone": "A"}, {**sample_response(), "timezone": "B"}]),
+        ])
+        first = asyncio.run(weather.get_forecast(40.0, -74.0))
+        a, cached, b = asyncio.run(weather.get_forecasts([(41.0, -75.0), (40.0, -74.0), (42.0, -76.0)]))
+        assert route.call_count == 2
+        assert route.calls[1].request.url.params["latitude"] == "41.0,42.0"
+        assert cached is first and (a.timezone, b.timezone) == ("A", "B")
+
+
+def test_too_many_at_once_does_not_stop_the_next_request():
+    with respx.mock:
+        route = respx.get(weather.OPEN_METEO_URL).mock(side_effect=[
+            httpx.Response(429, json={"error": True, "reason": "Too many concurrent requests"}),
+            httpx.Response(200, json=sample_response()),
+        ])
+        assert asyncio.run(weather.get_forecast(40.0, -74.0)) is None
+        assert asyncio.run(weather.get_forecast(40.0, -74.0)) is not None
+        assert route.call_count == 2
+
+
+def test_half_hour_time_zones_have_weather():
+    forecast = weather.parse_forecast(sample_response(times=(1800,)))
+    assert forecast.at(2 * 1800 - 1).cloud_cover == 10

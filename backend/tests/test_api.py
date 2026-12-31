@@ -25,16 +25,16 @@ def client(monkeypatch):
 @pytest.fixture
 def clear_skies(monkeypatch):
     forecast = make_forecast(datetime.now(timezone.utc) - timedelta(days=1), 18 * 24)
-    async def fake(lat, lon, client=None):
-        return forecast
-    monkeypatch.setattr(weather, "get_forecast", fake)
+    async def fake(places, client=None):
+        return [forecast] * len(places)
+    monkeypatch.setattr(weather, "get_forecasts", fake)
 
 
 @pytest.fixture
 def no_forecast(monkeypatch):
-    async def fake(lat, lon, client=None):
-        return None
-    monkeypatch.setattr(weather, "get_forecast", fake)
+    async def fake(places, client=None):
+        return [None] * len(places)
+    monkeypatch.setattr(weather, "get_forecasts", fake)
 
 
 def test_recommendations_are_sorted_and_use_local_times(client, clear_skies):

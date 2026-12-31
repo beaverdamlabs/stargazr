@@ -7,7 +7,7 @@ import time
 from collections import Counter, OrderedDict
 from dataclasses import dataclass
 from statistics import mean
-from typing import Dict, Iterable, Optional
+from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
 import httpx
 
@@ -99,7 +99,8 @@ def parse_forecast(data: dict) -> Forecast:
         if cloud_cover is None:
             continue  # An hour without cloud cover is no use for stargazing.
         code = value("weather_code", i)
-        hours[int(unix_time)] = HourWeather(
+        # Local hours fall on the half hour in UTC in places like South Australia and India.
+        hours[int(unix_time) // 3600 * 3600] = HourWeather(
             temperature_f=value("temperature_2m", i),
             humidity=value("relative_humidity_2m", i),
             cloud_cover=cloud_cover,
@@ -117,21 +118,35 @@ def parse_forecast(data: dict) -> Forecast:
 
 async def get_forecast(latitude: float, longitude: float,
                        client: Optional[httpx.AsyncClient] = None) -> Optional[Forecast]:
-    """The hourly forecast at a location, or None if it can't be fetched.
+    """The hourly forecast at a location, or None if it can't be fetched."""
+    return (await get_forecasts([(latitude, longitude)], client))[0]
 
+
+async def get_forecasts(places: Sequence[Tuple[float, float]],
+                        client: Optional[httpx.AsyncClient] = None) -> List[Optional[Forecast]]:
+    """The hourly forecast at each (latitude, longitude), or None where it can't be fetched.
+
+    Asks for every place in one request: Open-Meteo refuses more than a few at a time.
     Never invents data: callers must handle None and say so to the user.
     """
-    key = (round(latitude, 2), round(longitude, 2))  # ~1 km grid
-    cached = _cache.get(key)
-    if cached and time.time() - cached[1] < CACHE_TTL_SECONDS:
-        _cache.move_to_end(key)
-        return cached[0]
-    if time.time() < _status["retry_after"]:
-        return None
+    keys = [(round(lat, 2), round(lon, 2)) for lat, lon in places]  # ~1 km grid
+    found: Dict[Tuple[float, float], Forecast] = {}
+    for key in keys:
+        cached = _cache.get(key)
+        if cached and time.time() - cached[1] < CACHE_TTL_SECONDS:
+            _cache.move_to_end(key)
+            found[key] = cached[0]
+    missing = [key for key in dict.fromkeys(keys) if key not in found]
+    if missing and time.time() >= _status["retry_after"]:
+        found.update(await _request(missing, client))
+    return [found.get(key) for key in keys]
 
+
+async def _request(keys: List[Tuple[float, float]],
+                   client: Optional[httpx.AsyncClient]) -> Dict[Tuple[float, float], Forecast]:
     params = {
-        "latitude": key[0],
-        "longitude": key[1],
+        "latitude": ",".join(str(lat) for lat, _ in keys),
+        "longitude": ",".join(str(lon) for _, lon in keys),
         "hourly": ",".join(HOURLY_VARIABLES),
         "forecast_days": MAX_FORECAST_DAYS,
         "timeformat": "unixtime",
@@ -146,29 +161,36 @@ async def get_forecast(latitude: float, longitude: float,
         else:
             response = await client.get(OPEN_METEO_URL, params=params)
     except httpx.HTTPError as exc:
-        _failed(key, f"{type(exc).__name__}: {exc}", back_off=False)
-        return None
+        _failed(keys, f"{type(exc).__name__}: {exc}", back_off=False)
+        return {}
     if response.status_code != 200:
         # Open-Meteo explains refusals in the body: {"error": true, "reason": "..."}.
         try:
             reason = response.json().get("reason") or response.text
         except ValueError:
             reason = response.text
-        _failed(key, f"HTTP {response.status_code}: {reason}",
-                back_off=response.status_code == 429 or "limit" in str(reason).lower())
-        return None
+        # Too many at once passes in a moment; a used-up limit doesn't.
+        momentary = "concurrent" in str(reason).lower()
+        _failed(keys, f"HTTP {response.status_code}: {reason}",
+                back_off=not momentary and (response.status_code == 429 or "limit" in str(reason).lower()))
+        return {}
     try:
-        forecast = parse_forecast(response.json())
+        data = response.json()
+        # One place comes back as an object, several as a list in the order asked.
+        forecasts = [parse_forecast(d) for d in (data if isinstance(data, list) else [data])]
+        if len(forecasts) != len(keys):
+            raise ValueError(f"{len(forecasts)} forecasts for {len(keys)} places")
     except (ValueError, KeyError, TypeError) as exc:
-        _failed(key, f"Unreadable forecast: {exc}", back_off=False)
-        return None
+        _failed(keys, f"Unreadable forecast: {exc}", back_off=False)
+        return {}
     _status["ok"] = True
 
-    _cache[key] = (forecast, time.time())
-    _cache.move_to_end(key)
+    for key, forecast in zip(keys, forecasts):
+        _cache[key] = (forecast, time.time())
+        _cache.move_to_end(key)
     while len(_cache) > MAX_CACHE_ENTRIES:
         _cache.popitem(last=False)
-    return forecast
+    return dict(zip(keys, forecasts))
 
 
 # WMO weather codes -> (short condition, description)
