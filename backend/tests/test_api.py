@@ -150,3 +150,39 @@ def test_outlook_limits_and_accepts_any_place_name(client, clear_skies):
 def test_outlook_is_compressed(client, clear_skies):
     response = client.post("/outlook?places=2&days=3", json=LOCATION, headers={"Accept-Encoding": "gzip"})
     assert response.headers.get("content-encoding") == "gzip"
+
+
+def supplied_forecast(cloud):
+    first = int((datetime.now(timezone.utc) - timedelta(days=1)).timestamp()) // 3600 * 3600
+    times = [first + 3600 * i for i in range(16 * 24)]
+    return {"timezone": "America/New_York", "hourly": {
+        "time": times, "cloud_cover": [cloud] * len(times), "cloud_cover_low": [cloud] * len(times),
+        "weather_code": [0] * len(times), "visibility": [None] * len(times)}}
+
+
+def test_outlook_uses_the_browsers_forecasts_when_the_server_has_none(client, no_forecast):
+    body = {**LOCATION, "forecasts": [supplied_forecast(100), supplied_forecast(0)]}
+    tomorrow = client.post("/outlook?places=3&days=3", json=body).json()["nights"][1]
+    cloudy, clear, missing = tomorrow["places"]
+    assert cloudy["weather"]["cloud_cover"] == 100 and clear["weather"]["cloud_cover"] == 0
+    assert clear["night_score"] > cloudy["night_score"]
+    assert missing["weather_available"] is False
+    assert not weather._cache  # nobody else is served what a browser sent
+
+
+def test_outlook_prefers_the_servers_own_forecast(client, clear_skies):
+    body = {**LOCATION, "forecasts": [supplied_forecast(100)]}
+    night = client.post("/outlook?places=1&days=2", json=body).json()["nights"][1]
+    assert night["places"][0]["weather"]["cloud_cover"] == 0
+
+
+@pytest.mark.parametrize("hourly, status", [
+    ({}, 200), ({"time": [None], "cloud_cover": [5]}, 200),
+    ({"time": [0], "cloud_cover": ["cloudy"]}, 422), ({"time": [0] * 5000}, 422),
+])
+def test_unusable_supplied_forecasts_never_break_the_outlook(client, no_forecast, hourly, status):
+    body = {**LOCATION, "forecasts": [{"hourly": hourly}]}
+    response = client.post("/outlook?places=1&days=2", json=body)
+    assert response.status_code == status
+    if status == 200:
+        assert response.json()["nights"][1]["weather_available"] is False

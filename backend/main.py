@@ -3,7 +3,7 @@ import json
 import logging
 import os
 from datetime import datetime, time, timedelta, timezone
-from typing import List, Optional
+from typing import Annotated, Dict, List, Optional
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, Request
@@ -112,6 +112,22 @@ class LocationInput(BaseModel):
     longitude: float = Field(..., ge=-180, le=180)
     # Any script: place names come from a worldwide search ("Mont-Mégantic", "São Paulo").
     name: Optional[str] = Field(None, max_length=100, min_length=1, pattern=r"^[\w\s\-.,()']+$")
+
+
+Reading = Annotated[float, Field(ge=-1e10, le=1e10, allow_inf_nan=False)]
+Column = Annotated[List[Optional[Reading]], Field(max_length=24 * (weather.MAX_FORECAST_DAYS + 1))]
+
+
+class SuppliedForecast(BaseModel):
+    """An Open-Meteo response the browser fetched itself."""
+    timezone: str = Field("UTC", max_length=64)
+    hourly: Dict[str, Column] = Field(..., max_length=20)
+
+
+class OutlookInput(LocationInput):
+    # One per place, in the order of the outlook's places. Used only where the server
+    # couldn't get a forecast, and never cached, so they only affect this response.
+    forecasts: Optional[List[Optional[SuppliedForecast]]] = Field(None, max_length=10)
 
 
 class WeatherConditions(BaseModel):
@@ -275,8 +291,11 @@ def build_conditions(astro: NightAstronomy, score: NightScore, bortle: int,
 
 
 async def forecast_nights(latitude: float, longitude: float, nights: int, bortle: int,
-                          now: Optional[datetime] = None):
-    """[(astronomy, score)] for the next `nights` nights at a site, starting tonight."""
+                          now: Optional[datetime] = None, supplied: Optional[weather.Forecast] = None):
+    """[(astronomy, score)] for the next `nights` nights at a site, starting tonight.
+
+    `supplied` is the forecast to use if the server can't get its own.
+    """
     now = now or datetime.now(timezone.utc)
     tz = timezone_for(latitude, longitude)
     first = night_date_for(now, tz)
@@ -286,7 +305,7 @@ async def forecast_nights(latitude: float, longitude: float, nights: int, bortle
     astros = await asyncio.to_thread(
         lambda: [compute_night(latitude, longitude, first + timedelta(days=i), tz) for i in range(nights)]
     )
-    forecast = await forecast_task
+    forecast = await forecast_task or supplied
     return [(astro, score_night(astro, forecast, bortle, now=now)) for astro in astros]
 
 
@@ -357,7 +376,7 @@ async def get_stargazing_recommendations(request: Request, location: LocationInp
 
 @app.post("/outlook")
 @limiter.limit("20/minute")
-async def get_outlook(request: Request, location: LocationInput, places: int = 6, days: int = 30):
+async def get_outlook(request: Request, location: OutlookInput, places: int = 6, days: int = 30):
     """Every night for the next `days` (1-30) at the `places` (1-10) nearest dark sky zones.
 
     Ranks place and night together: each night names its best place. Also reports the
@@ -366,14 +385,22 @@ async def get_outlook(request: Request, location: LocationInput, places: int = 6
     days = min(max(days, 1), MAX_RECOMMENDATION_DAYS)
     zones = zones_by_distance(location.latitude, location.longitude)[:min(max(places, 1), 10)]
 
-    async def place_nights(zone: DarkSkyZone):
-        nights = await forecast_nights(zone.latitude, zone.longitude, days, zone.bortle_scale)
+    def supplied(i: int) -> Optional[weather.Forecast]:
+        given = location.forecasts[i] if location.forecasts and i < len(location.forecasts) else None
+        try:
+            return weather.parse_forecast(given.model_dump()) if given else None
+        except (ValueError, KeyError, TypeError):
+            return None
+
+    async def place_nights(i: int, zone: DarkSkyZone):
+        nights = await forecast_nights(zone.latitude, zone.longitude, days, zone.bortle_scale,
+                                       supplied=supplied(i))
         source = f"Dark Sky Zone: {zone.name}"
         return {astro.night_date.isoformat(): build_conditions(astro, score, zone.bortle_scale, False, source)
                 for astro, score in nights}
 
     home_task = asyncio.create_task(get_bortle(location.latitude, location.longitude))
-    per_place = await asyncio.gather(*(place_nights(z) for z in zones))
+    per_place = await asyncio.gather(*(place_nights(i, z) for i, z in enumerate(zones)))
     home_bortle, home_estimated = await home_task
 
     dates = sorted({d for nights in per_place for d in nights})[:days]
