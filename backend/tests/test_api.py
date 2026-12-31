@@ -198,6 +198,7 @@ CERTIFICATIONS = {
 def test_every_place_is_listed_once_with_a_known_certification():
     names = [z["name"] for z in main.DARK_SKY_ZONES]
     assert len(names) == len(set(names))
+    assert all(1 <= z["bortle_scale"] <= 9 for z in main.DARK_SKY_ZONES)
     assert {z["designation_type"] for z in main.DARK_SKY_ZONES} <= CERTIFICATIONS
 
 
@@ -205,7 +206,7 @@ def test_every_place_is_listed_once_with_a_known_certification():
     ("Death Valley National Park", 36.2, -116.8), ("Grand Canyon National Park", 36.1, -112.1),
     ("Big Bend National Park", 29.25, -103.25), ("Bee Cave", 30.3, -97.95),
     ("Mayo Dark Sky Park", 54.0, -9.8), ("Aotea Great Barrier Island", -36.2, 175.4),
-    ("Pic du Midi", 42.94, 0.14),
+    ("Pic du Midi", 42.94, 0.14), ("Badlands National Park", 43.75, -102.0),
 ])
 def test_places_are_where_they_should_be(name, latitude, longitude):
     zone = next(z for z in main.DARK_SKY_ZONES if z["name"] == name)

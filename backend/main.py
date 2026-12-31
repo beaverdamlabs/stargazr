@@ -153,6 +153,7 @@ class DarkSkyZone(BaseModel):
     designation_type: Optional[str] = "Undesignated"
     distance_miles: float
     description: str
+    url: Optional[str] = None  # its page at DarkSky International
 
 
 class HourlyCondition(BaseModel):
@@ -245,6 +246,7 @@ def zones_by_distance(latitude: float, longitude: float) -> List[DarkSkyZone]:
             designation_type=z.get("designation_type") or "Undesignated",
             distance_miles=round(geodesic(origin, (z["latitude"], z["longitude"])).miles, 1),
             description=z["description"],
+            url=z.get("url"),
         )
         for z in DARK_SKY_ZONES
     ]

@@ -26,6 +26,7 @@ export interface DarkSkyZone {
   designation_type: string;
   distance_miles: number;
   description: string;
+  url?: string | null; // its page at DarkSky International
 }
 
 export interface AstronomicalConditions {

@@ -8,7 +8,8 @@
     "country": "Deutschland",
     "state": "Bayern",
     "sky_quality": 21.67,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/bavarian-forest-national-park/"
   },
   {
     "name": "Bluff, Utah",
@@ -19,7 +20,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.74,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/bluff-utah/"
   },
   {
     "name": "Regional Natural Park of Morvan",
@@ -30,7 +32,8 @@
     "country": "France",
     "state": "Bourgogne-Franche-Comté",
     "sky_quality": 21.86,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/regional-natural-park-of-morvan/"
   },
   {
     "name": "Island of Anholt",
@@ -41,7 +44,8 @@
     "country": "Danmark",
     "state": "Region Midtjylland",
     "sky_quality": 21.9,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/island-of-anholt/"
   },
   {
     "name": "Jackson Hole Airport",
@@ -52,7 +56,8 @@
     "country": "United States",
     "state": "Wyoming",
     "sky_quality": 21.4,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/jackson-hole-airport/"
   },
   {
     "name": "Teton County",
@@ -63,7 +68,8 @@
     "country": "United States",
     "state": "Wyoming",
     "sky_quality": 20.32,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/teton-county/"
   },
   {
     "name": "Kestrel Nest EcoHut",
@@ -74,7 +80,8 @@
     "country": "Australia",
     "state": "New South Wales",
     "sky_quality": 21.93,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/kestrel-nest-ecohut/"
   },
   {
     "name": "Diamond Mountain Retreat Center",
@@ -85,7 +92,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.94,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/diamond-mountain-retreat-center/"
   },
   {
     "name": "Under Canvas ULUM Moab",
@@ -96,7 +104,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.95,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/under-canvas-ulum-moab/"
   },
   {
     "name": "Pousada Verbicaro",
@@ -107,7 +116,8 @@
     "country": "Brasil",
     "state": "Rio de Janeiro",
     "sky_quality": 21.51,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/under-canvas-lake-powell-grand-staircase-3/"
   },
   {
     "name": "Landes de Gascogne Regional Natural Park",
@@ -118,7 +128,8 @@
     "country": "France",
     "state": "Nouvelle-Aquitaine",
     "sky_quality": 21.35,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/landes-de-gascogne-regional-natural-park/"
   },
   {
     "name": "Tāhuna Glenorchy",
@@ -129,7 +140,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Otago",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/tahuna-glenorchy/"
   },
   {
     "name": "Sisters, Oregon",
@@ -140,7 +152,8 @@
     "country": "United States",
     "state": "Oregon",
     "sky_quality": 21.02,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/sisters-oregon/"
   },
   {
     "name": "Gower National Landscape, Wales",
@@ -151,7 +164,8 @@
     "country": "United Kingdom",
     "state": "Cymru / Wales",
     "sky_quality": 21.09,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/gower-national-landscape-wales/"
   },
   {
     "name": "Cottonwood Canyon State Park",
@@ -162,7 +176,8 @@
     "country": "United States",
     "state": "Oregon",
     "sky_quality": 21.93,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/cottonwood-canyon-state-park/"
   },
   {
     "name": "Browns Canyon National Monument",
@@ -173,7 +188,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.87,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/browns-canyon-national-monument/"
   },
   {
     "name": "Antelope, Oregon",
@@ -184,7 +200,8 @@
     "country": "United States",
     "state": "Oregon",
     "sky_quality": 21.93,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/antelope-oregon/"
   },
   {
     "name": "Thousand Hills State Park",
@@ -195,7 +212,8 @@
     "country": "United States",
     "state": "Missouri",
     "sky_quality": 21.84,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/thousand-hills-state-park/"
   },
   {
     "name": "Bisbee, Arizona",
@@ -206,7 +224,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.13,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/bisbee-arizona/"
   },
   {
     "name": "Oregon Caves National Monument and Preserve",
@@ -217,7 +236,8 @@
     "country": "United States",
     "state": "Oregon",
     "sky_quality": 21.96,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/oregon-caves-national-monument-and-preserve/"
   },
   {
     "name": "AlUla Manara and AlGharameel Nature Reserves",
@@ -228,7 +248,8 @@
     "country": "السعودية",
     "state": "منطقة المدينة المنورة",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/alula-manara-and-algharameel-nature-reserves/"
   },
   {
     "name": "Kaikōura",
@@ -239,7 +260,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Canterbury",
     "sky_quality": 21.86,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/kaikoura-international-dark-sky-sanctuary/"
   },
   {
     "name": "Town of Paonia",
@@ -250,7 +272,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.61,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/paonia-colorado/"
   },
   {
     "name": "Tubac, Arizona",
@@ -261,7 +284,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.65,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/tubac/"
   },
   {
     "name": "Gunnison Gorge National Conservation Area",
@@ -272,7 +296,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.94,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/gunnison-gorge-national-conservation-area/"
   },
   {
     "name": "Isle of Rum",
@@ -283,7 +308,8 @@
     "country": "United Kingdom",
     "state": "Alba / Scotland",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/isle-of-rum/"
   },
   {
     "name": "Eiweiler Star Village",
@@ -294,7 +320,8 @@
     "country": "Deutschland",
     "state": "Saarland",
     "sky_quality": 21.25,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/eiweiler-star-village/"
   },
   {
     "name": "Shield Ranch Barton Creek",
@@ -305,7 +332,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 19.83,
-    "bortle_scale": 6
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/shield-ranch-barton-creek/"
   },
   {
     "name": "Under Canvas Moab",
@@ -316,7 +344,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.83,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/under-canvas-moab/"
   },
   {
     "name": "Under Canvas Zion",
@@ -327,7 +356,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.75,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/under-canvas-zion/"
   },
   {
     "name": "Under Canvas Grand Canyon",
@@ -338,7 +368,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.86,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/under-canvas-grand-canyon/"
   },
   {
     "name": "Under Canvas Bryce Canyon",
@@ -349,7 +380,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/under-canvas-bryce-canyon/"
   },
   {
     "name": "Øvre Pasvik National Park",
@@ -360,7 +392,8 @@
     "country": "Norge",
     "state": null,
     "sky_quality": 21.97,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/ovre-pasvik-national-park/"
   },
   {
     "name": "Palm Beach Headland",
@@ -371,7 +404,8 @@
     "country": "Australia",
     "state": "New South Wales",
     "sky_quality": 20.77,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/palm-beach-headland/"
   },
   {
     "name": "Bruneau Dunes State Park",
@@ -382,7 +416,8 @@
     "country": "United States",
     "state": "Idaho",
     "sky_quality": 21.77,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/bruneau-dunes-state-park/"
   },
   {
     "name": "The City of Moab, Utah",
@@ -393,7 +428,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 20.23,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/the-city-of-moab/"
   },
   {
     "name": "Carrickalinga",
@@ -404,7 +440,8 @@
     "country": "Australia",
     "state": "South Australia",
     "sky_quality": 21.55,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/carrickalinga/"
   },
   {
     "name": "Kawarau Gibbston Dark Sky Park",
@@ -415,7 +452,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Otago",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/kawarau-gibbston-dark-sky-park/"
   },
   {
     "name": "Beaver Island State Wildlife Research Area",
@@ -426,7 +464,8 @@
     "country": "United States",
     "state": "Michigan",
     "sky_quality": 21.99,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/beaver-island-state-wildlife-research-area/"
   },
   {
     "name": "Mandø",
@@ -437,7 +476,8 @@
     "country": "Danmark",
     "state": "Region Syddanmark",
     "sky_quality": 21.69,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/mando/"
   },
   {
     "name": "Oregon Outback",
@@ -448,7 +488,8 @@
     "country": "United States",
     "state": "Oregon",
     "sky_quality": 21.63,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/oregon-outback-international-dark-sky-sanctuary-oregon/"
   },
   {
     "name": "Gantrisch Dark Sky Zone, Switzerland",
@@ -459,7 +500,8 @@
     "country": "Schweiz/Suisse/Svizzera/Svizra",
     "state": "Bern/Berne",
     "sky_quality": 21.49,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/gantrisch-dark-sky-zone-switzerland/"
   },
   {
     "name": "Oxford Forest Conservation Area, New Zealand",
@@ -470,7 +512,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Canterbury",
     "sky_quality": 21.78,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/oxford-forest-conservation-area-new-zealand/"
   },
   {
     "name": "Town of Castle Valley, Utah",
@@ -481,7 +524,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.96,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/castle_valley/"
   },
   {
     "name": "Presteigne & Norton Dark Sky Community, Wales",
@@ -492,7 +536,8 @@
     "country": "United Kingdom",
     "state": "Cymru / Wales",
     "sky_quality": 21.66,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/presteigne-norton-dark-sky-community-wales/"
   },
   {
     "name": "Jonestown, Texas",
@@ -503,7 +548,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 19.72,
-    "bortle_scale": 6
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/jonestown-texas/"
   },
   {
     "name": "Dark Sky Park Bulbjerg",
@@ -514,7 +560,8 @@
     "country": "Danmark",
     "state": null,
     "sky_quality": 21.75,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/dark-sky-park-bulbjerg/"
   },
   {
     "name": "Sinks Canyon State Park",
@@ -525,7 +572,8 @@
     "country": "United States",
     "state": "Wyoming",
     "sky_quality": 21.87,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/sinks-canyon-state-park/"
   },
   {
     "name": "Saguaro National Park",
@@ -536,7 +584,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 19.75,
-    "bortle_scale": 6
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/saguaro-national-park/"
   },
   {
     "name": "Sopotnia Wielka",
@@ -547,7 +596,8 @@
     "country": "Polska",
     "state": "województwo śląskie",
     "sky_quality": 21.32,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/sopotnia-wielka/"
   },
   {
     "name": "Under Canvas Lake Powell - Grand Staircase",
@@ -558,7 +608,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.89,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/under-canvas-lake-powell-grand-staircase/"
   },
   {
     "name": "Ynys Enlli - Bardsey Island",
@@ -569,7 +620,8 @@
     "country": "United Kingdom",
     "state": "Cymru / Wales",
     "sky_quality": 21.93,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/ynys-enlli-bardsey-island-dark-sky-sanctuary/"
   },
   {
     "name": "Joya-La Barreta Ecological Park",
@@ -580,7 +632,8 @@
     "country": "México",
     "state": "Querétaro",
     "sky_quality": 20.02,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/joya-la-barreta-ecological-park/"
   },
   {
     "name": "Regional Natural Park of Vercors",
@@ -591,7 +644,8 @@
     "country": "France",
     "state": "Auvergne-Rhône-Alpes",
     "sky_quality": 21.39,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/regional-natural-park-of-vercors/"
   },
   {
     "name": "Parc national du Mont-Tremblant",
@@ -602,7 +656,8 @@
     "country": "Canada",
     "state": "Québec",
     "sky_quality": 21.88,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/parc-national-du-mont-tremblant/"
   },
   {
     "name": "Minami-Rokuroshi",
@@ -613,7 +668,8 @@
     "country": "日本",
     "state": null,
     "sky_quality": 21.74,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/minami-rokuroshi/"
   },
   {
     "name": "Springdale, Utah",
@@ -624,7 +680,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.6,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/springdale-utah-dark-sky-community/"
   },
   {
     "name": "Arkaroola Wilderness Sanctuary",
@@ -635,7 +692,8 @@
     "country": "Australia",
     "state": "South Australia",
     "sky_quality": 22,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/arkaroola-wilderness-sanctuary-dark-sky-sanctuary/"
   },
   {
     "name": "Groveland, Florida",
@@ -646,7 +704,8 @@
     "country": "United States",
     "state": "Florida",
     "sky_quality": 20.31,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/groveland-florida-dark-sky-community/"
   },
   {
     "name": "Aenos National Park",
@@ -657,7 +716,8 @@
     "country": "Ελλάς",
     "state": "Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου",
     "sky_quality": 21.64,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/aenos-national-park-dark-sky-park/"
   },
   {
     "name": "Bee Cave",
@@ -668,7 +728,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 20.18,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/bee-cave-dark-sky-community/"
   },
   {
     "name": "Xichong, Shenzen",
@@ -679,7 +740,8 @@
     "country": "China",
     "state": "Guangdong Province",
     "sky_quality": 20.79,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/xichong-shenzhen-dark-sky-community/"
   },
   {
     "name": "City of Rocks National Reserve",
@@ -690,7 +752,8 @@
     "country": "United States",
     "state": "Idaho",
     "sky_quality": 21.93,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/city-of-rocks-dark-sky-park/"
   },
   {
     "name": "Wairarapa Dark Sky Reserve",
@@ -701,7 +764,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Wellington",
     "sky_quality": 21.97,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/wairarapa-dark-sky-reserve/"
   },
   {
     "name": "Lost Trail National Wildlife Refuge",
@@ -712,7 +776,8 @@
     "country": "United States",
     "state": "Montana",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/lost-trail-national-wildlife-refuge-dark-sky-sanctuary/"
   },
   {
     "name": "Merritt Reservoir State Recreation Area",
@@ -723,7 +788,8 @@
     "country": "United States",
     "state": "Nebraska",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/merritt-reservoir-dark-sky-park/"
   },
   {
     "name": "Parc du Mont-Bellevue",
@@ -734,7 +800,8 @@
     "country": "Canada",
     "state": "Québec",
     "sky_quality": 18.85,
-    "bortle_scale": 7
+    "bortle_scale": 7,
+    "url": "https://darksky.org/places/parc-du-mont-bellevue-urban-night-sky-place/"
   },
   {
     "name": "Keweenaw Dark Sky Park",
@@ -745,7 +812,8 @@
     "country": "United States",
     "state": "Michigan",
     "sky_quality": 21.94,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/keweenaw-michigan-dark-sky-park/"
   },
   {
     "name": "Blanco, Texas",
@@ -756,7 +824,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 20.9,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/city-of-blanco-texas-dark-sky-community/"
   },
   {
     "name": "Greater Big Bend International Dark Sky Reserve",
@@ -767,7 +836,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.9,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/greater-big-bend-international-dark-sky-reserve/"
   },
   {
     "name": "Jelsa",
@@ -778,7 +848,8 @@
     "country": "Hrvatska",
     "state": null,
     "sky_quality": 21.03,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": null
   },
   {
     "name": "Desengano State Park",
@@ -789,7 +860,8 @@
     "country": "Brasil",
     "state": "Rio de Janeiro",
     "sky_quality": 21.56,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/desengano-dark-sky-park/"
   },
   {
     "name": "Cape Lookout National Seashore",
@@ -800,7 +872,8 @@
     "country": "United States",
     "state": "North Carolina",
     "sky_quality": 21.65,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/cape-lookout-national-seashore-dark-sky-park/"
   },
   {
     "name": "West Penwith",
@@ -811,7 +884,8 @@
     "country": "United Kingdom",
     "state": "England",
     "sky_quality": 21.81,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/west-penwith-dark-sky-park/"
   },
   {
     "name": "Regional Natural Park of Millevaches in Limousin",
@@ -822,7 +896,8 @@
     "country": "France",
     "state": "Nouvelle-Aquitaine",
     "sky_quality": 21.87,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/regional-natural-park-of-millevaches-dark-sky-reserve/"
   },
   {
     "name": "Top of the Pines",
@@ -833,7 +908,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.93,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/top-of-the-pines-dark-sky-park/"
   },
   {
     "name": "Lyndon B. Johnson National Historical Park",
@@ -844,7 +920,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.38,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/lyndon-b-johnson-national-historical-park-dark-sky-park/"
   },
   {
     "name": "Milton Reimers Ranch Park",
@@ -855,7 +932,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 20.75,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/milton-reimers-ranch-park-dark-sky-park/"
   },
   {
     "name": "Bisei Town, Ibara City",
@@ -866,7 +944,8 @@
     "country": "Japan",
     "state": "Okayama",
     "sky_quality": 21.17,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/bisei-town-ibara-city-dark-sky-community/"
   },
   {
     "name": "Mammoth Cave National Park",
@@ -877,7 +956,8 @@
     "country": "United States",
     "state": "Kentucky",
     "sky_quality": 21.59,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/mammoth-cave-national-park-dark-sky-park/"
   },
   {
     "name": "Watoga State Park",
@@ -888,7 +968,8 @@
     "country": "United States",
     "state": "West Virginia",
     "sky_quality": 21.81,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/watoga-state-park-dark-sky-park/"
   },
   {
     "name": "Fry Family Park",
@@ -899,7 +980,8 @@
     "country": "United States",
     "state": "Ohio",
     "sky_quality": 19.93,
-    "bortle_scale": 6
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/fry-family-park-urban-night-sky-place/"
   },
   {
     "name": "Stacy Park",
@@ -910,7 +992,8 @@
     "country": "United States",
     "state": "Missouri",
     "sky_quality": 17.99,
-    "bortle_scale": 9
+    "bortle_scale": 9,
+    "url": "https://darksky.org/places/stacy-park-urban-night-sky-place/"
   },
   {
     "name": "North Ronaldsay Dark Sky Island",
@@ -921,7 +1004,8 @@
     "country": "United Kingdom",
     "state": "Alba / Scotland",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/north-ronaldsay-island-dark-sky-community/"
   },
   {
     "name": "Spiekeroog Star Island",
@@ -932,7 +1016,8 @@
     "country": "Deutschland",
     "state": "Niedersachsen",
     "sky_quality": 21.85,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/spiekeroog-star-island-dark-sky-community/"
   },
   {
     "name": "Pellworm Star Island",
@@ -943,7 +1028,8 @@
     "country": "Deutschland",
     "state": "Schleswig-Holstein",
     "sky_quality": 21.94,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/pellworm-star-island-dark-sky-community/"
   },
   {
     "name": "Palos Preserves",
@@ -954,7 +1040,8 @@
     "country": "United States",
     "state": "Illinois",
     "sky_quality": 17.89,
-    "bortle_scale": 9
+    "bortle_scale": 9,
+    "url": "https://darksky.org/places/palos-preserves-urban-night-sky-place/"
   },
   {
     "name": "Black Gap Wildlife Management Area",
@@ -965,7 +1052,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/black-gap-dark-sky-sanctuary/"
   },
   {
     "name": "Curecanti National Recreation Area",
@@ -976,7 +1064,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.9,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/curecanti-national-recreation-area-dark-sky-park/"
   },
   {
     "name": "Florissant Fossil Beds National Monument",
@@ -987,7 +1076,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.5,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/florissant-fossil-beds-national-monument-dark-sky-park/"
   },
   {
     "name": "Nucla and Naturita, Colorado",
@@ -998,7 +1088,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.64,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/nucla-and-naturita-colorado-dark-sky-community/"
   },
   {
     "name": "Zion National Park",
@@ -1009,7 +1100,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.95,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/zion-national-park-dark-sky-park/"
   },
   {
     "name": "AMC Maine Woods",
@@ -1020,7 +1112,8 @@
     "country": "United States",
     "state": "Maine",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/amc-maine-woods-dark-sky-park/"
   },
   {
     "name": "Crestone, Colorado",
@@ -1031,7 +1124,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.85,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/crestone-colorado-dark-sky-community/"
   },
   {
     "name": "Julian, California",
@@ -1042,7 +1136,8 @@
     "country": "United States",
     "state": "California",
     "sky_quality": 21.29,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/julian-dark-sky-community/"
   },
   {
     "name": "Prineville Reservoir State Park",
@@ -1053,7 +1148,8 @@
     "country": "United States",
     "state": "Oregon",
     "sky_quality": 21.78,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/prineville-reservoir-state-park-dark-sky-park/"
   },
   {
     "name": "Chiricahua National Monument",
@@ -1064,7 +1160,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.95,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/chiricahua-national-monument-dark-sky-park/"
   },
   {
     "name": "Naturpark Attersee-Traunsee",
@@ -1075,7 +1172,8 @@
     "country": "Österreich",
     "state": "Oberösterreich",
     "sky_quality": 21.5,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/naturpark-attersee-traunsee-dark-sky-park/"
   },
   {
     "name": "Natural Bridge State Park",
@@ -1086,7 +1184,8 @@
     "country": "United States",
     "state": "Virginia",
     "sky_quality": 21.4,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/natural-bridge-state-park-dark-sky-park/"
   },
   {
     "name": "Sky Meadows State Park",
@@ -1097,7 +1196,8 @@
     "country": "United States",
     "state": "Virginia",
     "sky_quality": 21.09,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/sky-meadows-state-park-dark-sky-park/"
   },
   {
     "name": "Mesa Verde National Park",
@@ -1108,7 +1208,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.92,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/mesa-verde-national-park-dark-sky-park/"
   },
   {
     "name": "Goosenecks State Park",
@@ -1119,7 +1220,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.96,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/goosenecks-state-park-dark-sky-park/"
   },
   {
     "name": "Fremont Indian State Park",
@@ -1130,7 +1232,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.92,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/fremont-indian-state-park-dark-sky-park/"
   },
   {
     "name": "Pipe Spring National Monument",
@@ -1141,7 +1244,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.84,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/pipe-spring-national-monument-dark-sky-park/"
   },
   {
     "name": "Quetico Provincial Park",
@@ -1152,7 +1256,8 @@
     "country": "Canada",
     "state": "Ontario",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/quetico-provincial-park-dark-sky-park/"
   },
   {
     "name": "Valles Caldera National Preserve",
@@ -1163,7 +1268,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 21.89,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/valles-caldera-national-preserve-dark-sky-park/"
   },
   {
     "name": "Rockport State Park",
@@ -1174,7 +1280,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.14,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/rockport-state-park-dark-sky-park/"
   },
   {
     "name": "Jordanelle State Park",
@@ -1185,7 +1292,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 20.73,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/jordanelle-state-park-dark-sky-park/"
   },
   {
     "name": "Medicine Rocks State Park",
@@ -1196,7 +1304,8 @@
     "country": "United States",
     "state": "Montana",
     "sky_quality": 21.85,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/medicine-rocks-state-park-dark-sky-sanctuary/"
   },
   {
     "name": "Yorkshire Dales National Park",
@@ -1207,7 +1316,8 @@
     "country": "United Kingdom",
     "state": "England",
     "sky_quality": 21.65,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/yorkshire-dales-national-park-dark-sky-reserve/"
   },
   {
     "name": "North York Moors National Park",
@@ -1218,7 +1328,8 @@
     "country": "United Kingdom",
     "state": "England",
     "sky_quality": 21.4,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/north-york-moors-national-park-dark-sky-reserve/"
   },
   {
     "name": "Voyageurs National Park",
@@ -1229,7 +1340,8 @@
     "country": "United States",
     "state": "Minnesota",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/voyageurs-national-park-dark-sky-park/"
   },
   {
     "name": "Kozushima Dark Sky Island",
@@ -1240,7 +1352,8 @@
     "country": "日本",
     "state": null,
     "sky_quality": 21.71,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/kozushima-island-dark-sky-park/"
   },
   {
     "name": "Lake Fork Earth and Sky Center",
@@ -1251,7 +1364,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.86,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/lake-fork-earth-and-sky-center-dark-sky-park/"
   },
   {
     "name": "Pisgah Astronomical Research Institute",
@@ -1262,7 +1376,8 @@
     "country": "United States",
     "state": "North Carolina",
     "sky_quality": 21.36,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/pisgah-astronomical-research-institute-dark-sky-park/"
   },
   {
     "name": "Timpanogos Cave National Monument",
@@ -1273,7 +1388,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 19.7,
-    "bortle_scale": 6
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/timpanogos-cave-national-monument-urban-night-sky-place/"
   },
   {
     "name": "Jackson Lake State Park",
@@ -1284,7 +1400,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.58,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/jackson-lake-state-park-dark-sky-park/"
   },
   {
     "name": "Boundary Waters Canoe Area Wilderness",
@@ -1295,7 +1412,8 @@
     "country": "United States",
     "state": "Minnesota",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/boundary-waters-canoe-area-dark-sky-sanctuary/"
   },
   {
     "name": "OM Dark Sky Park & Observatory",
@@ -1306,7 +1424,8 @@
     "country": "United Kingdom",
     "state": "Northern Ireland / Tuaisceart Éireann",
     "sky_quality": 21.54,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/om-dark-sky-park-and-observatory-dark-sky-park/"
   },
   {
     "name": "East Canyon State Park",
@@ -1317,7 +1436,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.08,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/east-canyon-state-park-dark-sky-park/"
   },
   {
     "name": "Hawthorn Woods, Illinois",
@@ -1328,7 +1448,8 @@
     "country": "United States",
     "state": "Illinois",
     "sky_quality": 19.27,
-    "bortle_scale": 6
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/hawthorn-woods-illinois-dark-sky-community/"
   },
   {
     "name": "Ridgway, Colorado",
@@ -1339,7 +1460,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.88,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/ridgway-colorado-dark-sky-community/"
   },
   {
     "name": "Wai-Iti",
@@ -1350,7 +1472,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Tasman",
     "sky_quality": 21.95,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/wai-iti-dark-sky-park/"
   },
   {
     "name": "Katahdin Woods and Waters National Monument",
@@ -1361,7 +1484,8 @@
     "country": "United States",
     "state": "Maine",
     "sky_quality": 21.97,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/katahdin-woods-and-waters-dark-sky-sanctuary/"
   },
   {
     "name": "Fredericksburg, Texas",
@@ -1372,7 +1496,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 20.18,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/fredericksburg-texas-dark-sky-community/"
   },
   {
     "name": "Lakewood Village, Texas",
@@ -1383,7 +1508,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 18.43,
-    "bortle_scale": 8
+    "bortle_scale": 8,
+    "url": "https://darksky.org/places/lakewood-village-texas-dark-sky-community/"
   },
   {
     "name": "Helper, Utah",
@@ -1394,7 +1520,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.4,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/helper-utah-dark-sky-community/"
   },
   {
     "name": "Niue",
@@ -1405,7 +1532,8 @@
     "country": "Niuē",
     "state": null,
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/niue-dark-sky-sanctuary/"
   },
   {
     "name": "Dr. T.K. Lawless County Park",
@@ -1416,7 +1544,8 @@
     "country": "United States",
     "state": "Michigan",
     "sky_quality": 20.68,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/dr-lawless-dark-sky-park/"
   },
   {
     "name": "Alpes Azur Mercantour",
@@ -1427,7 +1556,8 @@
     "country": "France",
     "state": "Provence-Alpes-Côte d'Azur",
     "sky_quality": 21.65,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/alpes-azur-mercantour-dark-sky-reserve/"
   },
   {
     "name": "El Morro National Monument",
@@ -1438,7 +1568,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 21.87,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/el-morro-national-monument-dark-sky-park/"
   },
   {
     "name": "Cottonwood, Arizona",
@@ -1449,7 +1580,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 20.98,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/cottonwood-arizona-dark-sky-community/"
   },
   {
     "name": "Vrani kamen",
@@ -1460,7 +1592,8 @@
     "country": "Hrvatska",
     "state": null,
     "sky_quality": 21.7,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/vrani-kamen-dark-sky-park/"
   },
   {
     "name": "River Murray",
@@ -1471,7 +1604,8 @@
     "country": "Australia",
     "state": "South Australia",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/river-murray-dark-sky-reserve/"
   },
   {
     "name": "Valle de Oro National Wildlife Refuge",
@@ -1482,7 +1616,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 19.32,
-    "bortle_scale": 6
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/valle-de-oro-national-wildlife-refuge-urban-night-sky-place/"
   },
   {
     "name": "Cranborne Chase",
@@ -1493,7 +1628,8 @@
     "country": "United Kingdom",
     "state": "England",
     "sky_quality": 21.4,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/cranborne-chase-dark-sky-reserve/"
   },
   {
     "name": "Fort Union National Monument",
@@ -1504,7 +1640,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 21.96,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/fort-union-national-monument-dark-sky-park/"
   },
   {
     "name": "Bryce Canyon National Park",
@@ -1515,7 +1652,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/bryce-canyon-national-park-dark-sky-park/"
   },
   {
     "name": "Hehuan Mountain",
@@ -1526,7 +1664,8 @@
     "country": "臺灣",
     "state": "南投縣",
     "sky_quality": 21.36,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/hehuan-mountain-dark-sky-park/"
   },
   {
     "name": "Arches National Park",
@@ -1537,7 +1676,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.83,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/arches-national-park-dark-sky-park/"
   },
   {
     "name": "Petrova Gora-Biljeg",
@@ -1548,7 +1688,8 @@
     "country": "Hrvatska",
     "state": null,
     "sky_quality": 21.7,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/petrova-gora-biljeg-dark-sky-park/"
   },
   {
     "name": "Buffalo National River",
@@ -1559,7 +1700,8 @@
     "country": "United States",
     "state": "Arkansas",
     "sky_quality": 21.64,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/buffalo-national-river-dark-sky-park/"
   },
   {
     "name": "The Jump-Up",
@@ -1570,7 +1712,8 @@
     "country": "Australia",
     "state": "Queensland",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/the-jump-up-dark-sky-sanctuary/"
   },
   {
     "name": "Great Sand Dunes National Park and Preserve",
@@ -1581,7 +1724,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/great-sand-dunes-national-park-dark-sky-park/"
   },
   {
     "name": "Tonto National Monument",
@@ -1592,7 +1736,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.54,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": null
   },
   {
     "name": "Dinosaur National Monument",
@@ -1603,7 +1748,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.96,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/dinosaur-national-monument-dark-sky-park/"
   },
   {
     "name": "!Ae!Hai Kalahari Heritage Park",
@@ -1614,7 +1760,8 @@
     "country": "South Africa",
     "state": "Northern Cape",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/aehai-kalahari-heritage-park-dark-sky-sanctuary/"
   },
   {
     "name": "Pitcairn Islands",
@@ -1625,7 +1772,8 @@
     "country": "Pitkern Ailen",
     "state": null,
     "sky_quality": 22,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/pitcairn-islands-dark-sky-sanctuary/"
   },
   {
     "name": "Massacre Rim Wilderness Study Area",
@@ -1636,7 +1784,8 @@
     "country": "United States",
     "state": "Nevada",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/massacre-rim-wilderness-study-area-dark-sky-sanctuary/"
   },
   {
     "name": "James River State Park",
@@ -1647,7 +1796,8 @@
     "country": "United States",
     "state": "Virginia",
     "sky_quality": 21.57,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/james-river-state-park-dark-sky-park/"
   },
   {
     "name": "Rappahannock County Park",
@@ -1658,7 +1808,8 @@
     "country": "United States",
     "state": "Virginia",
     "sky_quality": 21.36,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/rappahannock-county-park-dark-sky-park/"
   },
   {
     "name": "Norwood, Colorado",
@@ -1669,7 +1820,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.71,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/norwood-colorado-dark-sky-community/"
   },
   {
     "name": "Fulda, Hesse",
@@ -1680,7 +1832,8 @@
     "country": "Deutschland",
     "state": "Hessen",
     "sky_quality": 20.17,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/fulda-dark-sky-community/"
   },
   {
     "name": "Devils River State Natural Area - Del Norte Unit",
@@ -1691,7 +1844,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.95,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/devils-river-state-natural-area-dark-sky-sanctuary/"
   },
   {
     "name": "Stewart Island / Rakiura",
@@ -1702,7 +1856,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Southland",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/stewart-island-rakiura-dark-sky-sanctuary/"
   },
   {
     "name": "Tomintoul and Glenlivet - Cairngorms",
@@ -1713,7 +1868,8 @@
     "country": "United Kingdom",
     "state": "Alba / Scotland",
     "sky_quality": 21.86,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/tomintoul-glenlivet-cairngorms-dark-sky-park/"
   },
   {
     "name": "Middle Fork River Forest Preserve",
@@ -1724,7 +1880,8 @@
     "country": "United States",
     "state": "Illinois",
     "sky_quality": 21.3,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/middle-fork-river-forest-preserve-dark-sky-park/"
   },
   {
     "name": "Cévennes National Park",
@@ -1735,7 +1892,8 @@
     "country": "France",
     "state": "Occitanie",
     "sky_quality": 21.78,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/cevennes-dark-sky-reserve/"
   },
   {
     "name": "Petrified Forest National Park",
@@ -1746,7 +1904,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.95,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/petrified-forest-national-park-dark-sky-park/"
   },
   {
     "name": "Camp Verde, Arizona",
@@ -1757,7 +1916,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.34,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/camp-verde-dark-sky-park/"
   },
   {
     "name": "Wimberley Valley, Texas",
@@ -1768,7 +1928,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 20.95,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/wimberley-valley-texas-dark-sky-community/"
   },
   {
     "name": "Tumacácori National Historical Park",
@@ -1779,7 +1940,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.39,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/tumacacori-national-historical-park-dark-sky-park/"
   },
   {
     "name": "Winklmoosalm",
@@ -1790,7 +1952,8 @@
     "country": "Deutschland",
     "state": "Bayern",
     "sky_quality": 21.6,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/winklmoosalm-dark-sky-park/"
   },
   {
     "name": "Rainbow Bridge National Monument",
@@ -1801,7 +1964,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/rainbow-bridge-national-monument-dark-sky-sanctuary/"
   },
   {
     "name": "Iriomote-Ishigaki National Park",
@@ -1812,7 +1976,8 @@
     "country": "日本",
     "state": null,
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/iriomote-ishigaki-national-park-dark-sky-park/"
   },
   {
     "name": "Steinaker State Park",
@@ -1823,7 +1988,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.03,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/steinaker-state-park-dark-sky-park/"
   },
   {
     "name": "Anza-Borrego Desert State Park",
@@ -1834,7 +2000,8 @@
     "country": "United States",
     "state": "California",
     "sky_quality": 21.84,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/anza-borrego-dark-sky-park/"
   },
   {
     "name": "Torrey, Utah",
@@ -1845,7 +2012,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.78,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/torrey-utah-dark-sky-community/"
   },
   {
     "name": "Fountain Hills, Arizona",
@@ -1856,7 +2024,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 19.72,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/fountain-hills-arizona-dark-sky-community/"
   },
   {
     "name": "Central Idaho",
@@ -1867,7 +2036,8 @@
     "country": "United States",
     "state": "Idaho",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/central-idaho-dark-sky-reserve/"
   },
   {
     "name": "Big Bend Ranch State Park",
@@ -1878,7 +2048,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/big-bend-ranch-dark-sky-park/"
   },
   {
     "name": "Obed Wild and Scenic River",
@@ -1889,7 +2060,8 @@
     "country": "United States",
     "state": "Tennessee",
     "sky_quality": 21.38,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/obed-wild-and-scenic-river-dark-sky-park/"
   },
   {
     "name": "Ketchum, Idaho",
@@ -1900,7 +2072,8 @@
     "country": "United States",
     "state": "Idaho",
     "sky_quality": 21.63,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/ketchum-dark-sky-community/"
   },
   {
     "name": "Ramon Crater Nature Reserve",
@@ -1911,7 +2084,8 @@
     "country": "ישראל",
     "state": "מחוז הדרום",
     "sky_quality": 21.66,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/ramon-crater-nature-reserve-dark-sky-park/"
   },
   {
     "name": "Kartchner Caverns State Park",
@@ -1922,7 +2096,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.7,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/kartchner-caverns-state-park-dark-sky-park/"
   },
   {
     "name": "Craters Of The Moon National Monument",
@@ -1933,7 +2108,8 @@
     "country": "United States",
     "state": "Idaho",
     "sky_quality": 21.97,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/craters-of-the-moon-national-monument-dark-sky-park/"
   },
   {
     "name": "Joshua Tree National Park",
@@ -1944,7 +2120,8 @@
     "country": "United States",
     "state": "California",
     "sky_quality": 21.88,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/joshua-tree-national-park-dark-sky-park/"
   },
   {
     "name": "Bodmin Moor Dark Sky Landscape",
@@ -1955,7 +2132,8 @@
     "country": "United Kingdom",
     "state": "England",
     "sky_quality": 21.8,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/bodmin-moor-dark-sky-park/"
   },
   {
     "name": "Albanyà",
@@ -1966,7 +2144,8 @@
     "country": "España",
     "state": "Catalunya",
     "sky_quality": 21.24,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/albanya-dark-sky-park/"
   },
   {
     "name": "Aotea Great Barrier Island",
@@ -1977,7 +2156,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Auckland",
     "sky_quality": 21.99,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/aotea-great-barrier-island-dark-sky-sanctuary/"
   },
   {
     "name": "Bükk National Park",
@@ -1988,7 +2168,8 @@
     "country": "Magyarország",
     "state": "Alföld és Észak",
     "sky_quality": 21.37,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/bukk-national-park-dark-sky-park/"
   },
   {
     "name": "Newport State Park",
@@ -1999,7 +2180,8 @@
     "country": "United States",
     "state": "Wisconsin",
     "sky_quality": 21.87,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/newport-state-park-dark-sky-park/"
   },
   {
     "name": "Waterton-Glacier International Peace Park",
@@ -2010,7 +2192,8 @@
     "country": "Canada",
     "state": "Alberta",
     "sky_quality": 21.88,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/waterton-glacier-international-peace-park-dark-sky-park/"
   },
   {
     "name": "Antelope Island State Park",
@@ -2021,7 +2204,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.3,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/antelope-island-dark-sky-park/"
   },
   {
     "name": "Møn and Nyord",
@@ -2032,7 +2216,8 @@
     "country": "Danmark",
     "state": "Region Sjælland",
     "sky_quality": 21.82,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/mon-and-nyord-dark-sky-park/"
   },
   {
     "name": "Cedar Breaks National Monument",
@@ -2043,7 +2228,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.82,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/cedar-breaks-national-monument-dark-sky-park/"
   },
   {
     "name": "South Llano River State Park",
@@ -2054,7 +2240,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.73,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/south-llano-river-state-park-dark-sky-park/"
   },
   {
     "name": "Stephen C. Foster State Park",
@@ -2065,7 +2252,8 @@
     "country": "United States",
     "state": "Georgia",
     "sky_quality": 21.78,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/stephen-c-foster-state-park-dark-sky-park/"
   },
   {
     "name": "Big Cypress National Preserve",
@@ -2076,7 +2264,8 @@
     "country": "United States",
     "state": "Florida",
     "sky_quality": 21.8,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/big-cypress-dark-sky-park/"
   },
   {
     "name": "Lauwersmeer National Park",
@@ -2087,7 +2276,8 @@
     "country": "Nederland",
     "state": "Fryslân",
     "sky_quality": 21.31,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/lauwersmeer-national-park-dark-sky-park/"
   },
   {
     "name": "Salinas Pueblo Missions National Monument",
@@ -2098,7 +2288,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 21.95,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/salinas-pueblo-missions-national-monument-dark-sky-park/"
   },
   {
     "name": "Goblin Valley State Park",
@@ -2109,7 +2300,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/goblin-valley-state-park-dark-sky-park/"
   },
   {
     "name": "Capulin Volcano National Monument",
@@ -2120,7 +2312,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 21.97,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/capulin-volcano-national-monument-dark-sky-park/"
   },
   {
     "name": "Warrumbungle Dark Sky Park",
@@ -2131,7 +2324,8 @@
     "country": "Australia",
     "state": "New South Wales",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/warrumbungle-dark-sky-park/"
   },
   {
     "name": "Grand Canyon National Park",
@@ -2142,7 +2336,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/grand-canyon-national-park-dark-sky-park/"
   },
   {
     "name": "Dead Horse Point State Park",
@@ -2153,7 +2348,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.89,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/dead-horse-point-state-park-dark-sky-park/"
   },
   {
     "name": "Moore's Reserve",
@@ -2164,7 +2360,8 @@
     "country": "United Kingdom",
     "state": "England",
     "sky_quality": 21.21,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/moores-reserve-south-downs-dark-sky-reserve/"
   },
   {
     "name": "Great Basin National Park",
@@ -2175,7 +2372,8 @@
     "country": "United States",
     "state": "Nevada",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/great-basin-national-park-dark-sky-park/"
   },
   {
     "name": "Mayo Dark Sky Park",
@@ -2186,7 +2384,8 @@
     "country": "Éire / Ireland",
     "state": "Connacht",
     "sky_quality": 21.97,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/mayo-dark-sky-park/"
   },
   {
     "name": "Flagstaff Area National Monuments",
@@ -2197,7 +2396,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.76,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/flagstaff-area-national-monuments-dark-sky-park/"
   },
   {
     "name": "Big Park / Village of Oak Creek, Arizona",
@@ -2208,7 +2408,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 20.99,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/big-park-village-of-oak-creek-dark-sky-community/"
   },
   {
     "name": "Moffat",
@@ -2219,7 +2420,8 @@
     "country": "United Kingdom",
     "state": "Alba / Scotland",
     "sky_quality": 21.66,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/moffat-dark-sky-community/"
   },
   {
     "name": "Cosmic Campground",
@@ -2230,7 +2432,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/cosmic-campground-dark-sky-place/"
   },
   {
     "name": "Kissimmee Prairie Preserve State Park",
@@ -2241,7 +2444,8 @@
     "country": "United States",
     "state": "Florida",
     "sky_quality": 21.55,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/kissimmee-prairie-preserve-dark-sky-park/"
   },
   {
     "name": "Eryri National Park (Snowdonia)",
@@ -2252,7 +2456,8 @@
     "country": "United Kingdom",
     "state": "Cymru / Wales",
     "sky_quality": 21.67,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/snowdonia-national-park-dark-sky-reserve/"
   },
   {
     "name": "Horseshoe Bay, Texas",
@@ -2263,7 +2468,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.05,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/horseshoe-bay-texas-dark-sky-community/"
   },
   {
     "name": "UBarU Camp and Retreat Center",
@@ -2274,7 +2480,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.64,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/ubaru-camp-and-retreat-center-dark-sky-park/"
   },
   {
     "name": "Yeongyang Firefly Eco Park",
@@ -2285,7 +2492,8 @@
     "country": "대한민국",
     "state": null,
     "sky_quality": 21.39,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/yeongyang-firefly-eco-park-dark-sky-park/"
   },
   {
     "name": "Black Canyon of the Gunnison National Park",
@@ -2296,7 +2504,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.77,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/black-canyon-of-the-gunnison-national-park-dark-sky-park/"
   },
   {
     "name": "Canyonlands National Park",
@@ -2307,7 +2516,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/canyonlands-national-park-dark-sky-park/"
   },
   {
     "name": "Bon Accord, Alberta",
@@ -2318,7 +2528,8 @@
     "country": "Canada",
     "state": "Alberta",
     "sky_quality": 20.4,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/bon-accord-dark-sky-community/"
   },
   {
     "name": "Gabriela Mistral",
@@ -2329,7 +2540,8 @@
     "country": "Chile",
     "state": "Región de Coquimbo",
     "sky_quality": 21.94,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/gabriela-mistral-dark-sky-sanctuary/"
   },
   {
     "name": "Elan Valley Estate",
@@ -2340,7 +2552,8 @@
     "country": "United Kingdom",
     "state": "Cymru / Wales",
     "sky_quality": 21.79,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/elan-valley-dark-sky-park/"
   },
   {
     "name": "Staunton River State Park",
@@ -2351,7 +2564,8 @@
     "country": "United States",
     "state": "Virginia",
     "sky_quality": 21.38,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/staunton-river-state-park-dark-sky-park/"
   },
   {
     "name": "De Boschplaat",
@@ -2362,7 +2576,8 @@
     "country": "Nederland",
     "state": null,
     "sky_quality": 21.89,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/de-boschplaat-dark-sky-park/"
   },
   {
     "name": "Geauga Observatory Park",
@@ -2373,7 +2588,8 @@
     "country": "United States",
     "state": "Ohio",
     "sky_quality": 20.45,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/geauga-observatory-park-dark-sky-park/"
   },
   {
     "name": "Zselic National Landscape Protection Area",
@@ -2384,7 +2600,8 @@
     "country": "Magyarország",
     "state": "Dunántúl",
     "sky_quality": 21.49,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/zselic-national-landscape-protection-area-dark-sky-park/"
   },
   {
     "name": "Grand Canyon-Parashant National Monument",
@@ -2395,7 +2612,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.92,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/grand-canyon-parashant-national-monument-dark-sky-park/"
   },
   {
     "name": "Pickett CCC Memorial State Park & Pogue Creek Canyon State Natural Area",
@@ -2406,7 +2624,8 @@
     "country": "United States",
     "state": "Tennessee",
     "sky_quality": 21.66,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/pickett-memorial-and-pogue-creek-canyon-dark-sky-park/"
   },
   {
     "name": "Oracle State Park",
@@ -2417,7 +2636,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.38,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/oracle-state-park-dark-sky-park/"
   },
   {
     "name": "Northumberland National Park and Kielder Water & Forest Park",
@@ -2428,7 +2648,8 @@
     "country": "United Kingdom",
     "state": "England",
     "sky_quality": 21.85,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/northumberland-national-park-and-kielder-water-forest-dark-sky-park/"
   },
   {
     "name": "North Fork Park",
@@ -2439,7 +2660,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.3,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/north-fork-park-dark-sky-park/"
   },
   {
     "name": "Hovenweep National Monument",
@@ -2450,7 +2672,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.92,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/hovenweep-national-monument-dark-sky-park/"
   },
   {
     "name": "Hortobágy National Park",
@@ -2461,7 +2684,8 @@
     "country": "Hungary",
     "state": "Hortobágy",
     "sky_quality": 21.85,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/hortobagy-national-park-dark-sky-park/"
   },
   {
     "name": "Headlands",
@@ -2472,7 +2696,8 @@
     "country": "United States",
     "state": "Michigan",
     "sky_quality": 21.58,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/headlands-dark-sky-park/"
   },
   {
     "name": "Galloway Forest Park",
@@ -2483,7 +2708,8 @@
     "country": "United Kingdom",
     "state": "Alba / Scotland",
     "sky_quality": 21.91,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/galloway-forest-park-dark-sky-park/"
   },
   {
     "name": "Enchanted Rock State Natural Area",
@@ -2494,7 +2720,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.74,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/enchanted-rock-state-natural-area-dark-sky-park/"
   },
   {
     "name": "Eifel National Park",
@@ -2505,7 +2732,8 @@
     "country": "Deutschland",
     "state": "Nordrhein-Westfalen",
     "sky_quality": 21,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/eifel-national-park-dark-sky-park/"
   },
   {
     "name": "Copper Breaks State Park",
@@ -2516,7 +2744,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 21.88,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/copper-breaks-state-park-dark-sky-park/"
   },
   {
     "name": "Clayton Lake State Park",
@@ -2527,7 +2756,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 21.99,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/clayton-lake-state-park-dark-sky-park/"
   },
   {
     "name": "Cherry Springs State Park",
@@ -2538,7 +2768,8 @@
     "country": "United States",
     "state": "Pennsylvania",
     "sky_quality": 21.86,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/cherry-springs-state-park-dark-sky-park/"
   },
   {
     "name": "Chaco Culture National Historical Park",
@@ -2549,7 +2780,8 @@
     "country": "United States",
     "state": "New Mexico",
     "sky_quality": 21.93,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/chaco-culture-national-historic-park-dark-sky-park/"
   },
   {
     "name": "Capitol Reef National Park",
@@ -2560,7 +2792,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/capitol-reef-national-park-dark-sky-park/"
   },
   {
     "name": "Mayland Earth to Sky Park & Bare Dark Sky Observatory",
@@ -2571,7 +2804,8 @@
     "country": "United States",
     "state": "North Carolina",
     "sky_quality": 21.3,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/mayland-earth-to-sky-park-dark-sky-park/"
   },
   {
     "name": "Natural Bridges National Monument",
@@ -2582,7 +2816,8 @@
     "country": "United States",
     "state": "Utah",
     "sky_quality": 21.99,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/natural-bridges-national-monument-dark-sky-park/"
   },
   {
     "name": "NamibRand Nature Reserve",
@@ -2593,7 +2828,8 @@
     "country": "Namibia",
     "state": "Hardap Region",
     "sky_quality": 22,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/namibrand-dark-sky-reserve/"
   },
   {
     "name": "Westcliffe and Silver Cliff, Colorado",
@@ -2604,7 +2840,8 @@
     "country": "United States",
     "state": "Colorado",
     "sky_quality": 21.79,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/westcliffe-and-silver-cliff-dark-sky-community/"
   },
   {
     "name": "Thunder Mountain Pootsee Nightsky",
@@ -2615,7 +2852,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/kaibab-paiute-indian-reservation-dark-sky-community/"
   },
   {
     "name": "Sark, Channel Islands",
@@ -2626,7 +2864,8 @@
     "country": "Guernsey",
     "state": null,
     "sky_quality": 21.92,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/sark-dark-sky-community/"
   },
   {
     "name": "Coll",
@@ -2637,7 +2876,8 @@
     "country": "United Kingdom",
     "state": "Alba / Scotland",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/coll-dark-sky-community/"
   },
   {
     "name": "Beverly Shores, Indiana",
@@ -2648,7 +2888,8 @@
     "country": "United States",
     "state": "Indiana",
     "sky_quality": 20.51,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/beverly-shores-indiana-dark-sky-community/"
   },
   {
     "name": "Borrego Springs, California",
@@ -2659,7 +2900,8 @@
     "country": "United States",
     "state": "California",
     "sky_quality": 21.59,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/borrego-springs-dark-sky-community/"
   },
   {
     "name": "Dripping Springs, Texas",
@@ -2670,7 +2912,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 20.23,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/dripping-springs-dark-sky-community/"
   },
   {
     "name": "Flagstaff, Arizona",
@@ -2681,7 +2924,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 20.84,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/flagstaff-arizona-dark-sky-community/"
   },
   {
     "name": "Homer Glen, Illinois",
@@ -2692,7 +2936,8 @@
     "country": "United States",
     "state": "Illinois",
     "sky_quality": 18.98,
-    "bortle_scale": 6
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/homer-glen-illinois-dark-sky-community/"
   },
   {
     "name": "Sedona, Arizona",
@@ -2703,7 +2948,8 @@
     "country": "United States",
     "state": "Arizona",
     "sky_quality": 20.78,
-    "bortle_scale": 5
+    "bortle_scale": 5,
+    "url": "https://darksky.org/places/sedona-arizona-dark-sky-community/"
   },
   {
     "name": "Bannau Brycheiniog National Park (Brecon Beacons)",
@@ -2714,7 +2960,8 @@
     "country": "United Kingdom",
     "state": "Cymru / Wales",
     "sky_quality": 21.54,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/brecon-beacons-national-park-dark-sky-reserve/"
   },
   {
     "name": "Pic du Midi",
@@ -2725,7 +2972,8 @@
     "country": "France",
     "state": "Occitanie",
     "sky_quality": 21.73,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/pic-du-midi-dark-sky-reserve/"
   },
   {
     "name": "Kerry",
@@ -2736,7 +2984,8 @@
     "country": "Éire / Ireland",
     "state": null,
     "sky_quality": 21.97,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/kerry-dark-sky-reserve/"
   },
   {
     "name": "Rhön",
@@ -2747,7 +2996,8 @@
     "country": "Deutschland",
     "state": "Thüringen",
     "sky_quality": 21.72,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/rhon-dark-sky-reserve/"
   },
   {
     "name": "Aoraki Mackenzie",
@@ -2758,7 +3008,8 @@
     "country": "New Zealand / Aotearoa",
     "state": "Canterbury",
     "sky_quality": 21.93,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/aoraki-mackenzie-dark-sky-reserve/"
   },
   {
     "name": "Westhavelland",
@@ -2769,7 +3020,8 @@
     "country": "Deutschland",
     "state": "Brandenburg",
     "sky_quality": 21.6,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/westhavelland-dark-sky-reserve/"
   },
   {
     "name": "Exmoor National Park",
@@ -2780,7 +3032,8 @@
     "country": "United Kingdom",
     "state": "England",
     "sky_quality": 21.69,
-    "bortle_scale": 4
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/exmoor-national-park-dark-sky-place/"
   },
   {
     "name": "Mont-Mégantic",
@@ -2791,7 +3044,8 @@
     "country": "Canada",
     "state": "Québec",
     "sky_quality": 21.83,
-    "bortle_scale": 3
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/mont-megantic-dark-sky-reserve/"
   },
   {
     "name": "Big Bend National Park",
@@ -2802,7 +3056,8 @@
     "country": "United States",
     "state": "Texas",
     "sky_quality": 22.0,
-    "bortle_scale": 1
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/big-bend-national-park-dark-sky-park/"
   },
   {
     "name": "Death Valley National Park",
@@ -2813,6 +3068,439 @@
     "country": "United States",
     "state": "California",
     "sky_quality": 21.98,
-    "bortle_scale": 2
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/death-valley-national-park-dark-sky-park/"
+  },
+  {
+    "name": "AlUla Journey Through Time and Harrat Uwayrid",
+    "latitude": 26.60853,
+    "longitude": 37.92316,
+    "designation_type": "International Dark Sky Community",
+    "description": "Oasis towns, ancient sites and a volcanic nature reserve in north-west Saudi Arabia. It is the first Dark Sky Community in the Middle East and North Africa, joining up with the dark sky parks nearby.",
+    "country": "السعودية",
+    "state": "منطقة المدينة المنورة",
+    "sky_quality": 18.98,
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/alula-master-plan-1-mp1-harrat-uwayrid-nature-reserve-dark-sky-community/"
+  },
+  {
+    "name": "Río Grande del Norte National Monument",
+    "latitude": 36.680989,
+    "longitude": -105.671303,
+    "designation_type": "International Dark Sky Park",
+    "description": "A high, open plateau near Taos, at about 7,000 feet, cut by the gorge of the Rio Grande. It has been a national monument since 2013, and its night sky is one of the things it protects.",
+    "country": "United States",
+    "state": "New Mexico",
+    "sky_quality": 21.92,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/rio-grande-del-norte-national-monument/"
+  },
+  {
+    "name": "Naturpark Sölktäler",
+    "latitude": 47.4075,
+    "longitude": 13.9689,
+    "designation_type": "International Dark Sky Park",
+    "description": "Two long glacial valleys in the Niedere Tauern mountains of Styria, climbing to alpine pastures, lakes and the Sölk Pass. On a clear night without a moon, the Milky Way reaches from one horizon to the other.",
+    "country": "Österreich",
+    "state": "Steiermark",
+    "sky_quality": 21.9,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/naturpark-solktaler/"
+  },
+  {
+    "name": "Shenzhen Fairy Lake Botanical Garden",
+    "latitude": 22.568518,
+    "longitude": 114.168889,
+    "designation_type": "Urban Night Sky Place",
+    "description": "A large botanical garden between Wutong Mountain and a reservoir on the eastern edge of Shenzhen. The hills give it some shelter from the lights of the city.",
+    "country": "中国",
+    "state": "广东省",
+    "sky_quality": 18.89,
+    "bortle_scale": 7,
+    "url": "https://darksky.org/places/shenzhen-fairy-lake-botanical-garden/"
+  },
+  {
+    "name": "Fiordland National Park",
+    "latitude": -45.404,
+    "longitude": 167.37,
+    "designation_type": "International Dark Sky Park",
+    "description": "The whole of New Zealand’s largest national park, in the far south-west of the South Island: fiords, mountains, rainforest and very few people. Part of a World Heritage Area.",
+    "country": "New Zealand / Aotearoa",
+    "state": "Southland",
+    "sky_quality": 22.0,
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/fiordland-national-park/"
+  },
+  {
+    "name": "Lalashan (R’ra)",
+    "latitude": 24.6799,
+    "longitude": 121.3839,
+    "designation_type": "Urban Night Sky Place",
+    "description": "A misty cloud forest in the mountains of Taoyuan, on the ancestral land of the Atayal people. The ridges hide the glow of Taipei, about 40 km away. It was the first Urban Night Sky Place in Taiwan.",
+    "country": "臺灣",
+    "state": null,
+    "sky_quality": 21.06,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/lalashan-rra/"
+  },
+  {
+    "name": "Zhangwu",
+    "latitude": 30.7785,
+    "longitude": 119.5413,
+    "designation_type": "Urban Night Sky Place",
+    "description": "A hilltop in the bamboo-covered mountains of Anji County, Zhejiang, at about 680 metres. It gives people in the nearby cities somewhere easy to reach for a night under the stars.",
+    "country": "中国",
+    "state": "浙江省",
+    "sky_quality": 21.32,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/zhangwu/"
+  },
+  {
+    "name": "Golden Gate Canyon State Park",
+    "latitude": 39.83104,
+    "longitude": -105.410125,
+    "designation_type": "Urban Night Sky Place",
+    "description": "More than 12,000 acres of aspen, pine and meadow about an hour from Denver. Its hills, from 7,600 to over 10,000 feet, help to block the city’s glow. There is camping.",
+    "country": "United States",
+    "state": "Colorado",
+    "sky_quality": 21.0,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/golden-gate-canyon-state-park/"
+  },
+  {
+    "name": "Karlu Karlu",
+    "latitude": -20.565,
+    "longitude": 134.28,
+    "designation_type": "International Dark Sky Sanctuary",
+    "description": "The great round boulders also known as the Devils Marbles, in the remote Barkly Region of the Northern Territory. The place is sacred to its Traditional Owners.",
+    "country": "Australia",
+    "state": null,
+    "sky_quality": 22.0,
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/karlu-karlu-australia/"
+  },
+  {
+    "name": "Frisco, Colorado",
+    "latitude": 39.575768,
+    "longitude": -106.098851,
+    "designation_type": "International Dark Sky Community",
+    "description": "A mountain town in Summit County that began with mining in the 1870s, now surrounded by ski areas.",
+    "country": "United States",
+    "state": "Colorado",
+    "sky_quality": 21.33,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/frisco-colorado/"
+  },
+  {
+    "name": "Syrjävaara",
+    "latitude": 62.85953,
+    "longitude": 29.012634,
+    "designation_type": "International Dark Sky Park",
+    "description": "A privately owned forest reserve on a 300-year-old farm in eastern Finland. It is known for its northern lights, and lies on a route used by migrating Arctic birds.",
+    "country": "Suomi / Finland",
+    "state": "Pohjois-Savo",
+    "sky_quality": 21.84,
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/syrjavaara-finland/"
+  },
+  {
+    "name": "Weißbach bei Lofer",
+    "latitude": 47.522,
+    "longitude": 12.753,
+    "designation_type": "International Dark Sky Park and Community",
+    "description": "A small village and nature park in the Saalach Valley, in the state of Salzburg, ringed by limestone mountains close to the Bavarian border. About 420 people live here.",
+    "country": "Österreich",
+    "state": "Salzburg",
+    "sky_quality": 21.78,
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/weisbach-nature-park-and-municipality/"
+  },
+  {
+    "name": "Badlands National Park",
+    "latitude": 43.7488,
+    "longitude": -101.9413,
+    "designation_type": "International Dark Sky Park",
+    "description": "Eroded buttes and wide mixed-grass prairie in western South Dakota. The land is remote and the air is dry, with little light for miles, so the Milky Way stands out.",
+    "country": "United States",
+    "state": "South Dakota",
+    "sky_quality": 21.97,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/badlands-national-park/"
+  },
+  {
+    "name": "Sunshine Coast Hinterland",
+    "latitude": -26.75751,
+    "longitude": 152.864566,
+    "designation_type": "International Dark Sky Reserve",
+    "description": "More than 870 square kilometres of hills and small towns behind the Queensland coast, about an hour from Brisbane. It was the first Dark Sky Reserve on Australia’s east coast.",
+    "country": "Australia",
+    "state": "Queensland",
+    "sky_quality": 21.65,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/sunshine-coast/"
+  },
+  {
+    "name": "Organ Pipe Cactus National Monument",
+    "latitude": 31.957746,
+    "longitude": -112.794257,
+    "designation_type": "International Dark Sky Park",
+    "description": "Over 330,000 acres of Sonoran Desert on the Mexican border, a day or overnight trip from Phoenix or Tucson. The park has refitted its lights and runs star parties and telescope nights.",
+    "country": "United States",
+    "state": "Arizona",
+    "sky_quality": 21.9,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/organ-pipe-cactus-national-monument/"
+  },
+  {
+    "name": "Apache Junction Municipal Complex",
+    "latitude": 33.423181,
+    "longitude": -111.542736,
+    "designation_type": "Urban Night Sky Place",
+    "description": "The city hall campus in Apache Junction, about 35 miles east of Phoenix, with open desert on two sides and the Superstition Mountains behind it.",
+    "country": "United States",
+    "state": "Arizona",
+    "sky_quality": 19.44,
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/apache-junction-municipal-complex/"
+  },
+  {
+    "name": "Stärepark Pëtschent",
+    "latitude": 49.9623,
+    "longitude": 6.1245,
+    "designation_type": "International Dark Sky Community",
+    "description": "The rural municipality of Putscheid in the Luxembourg Ardennes, near the German border: wooded ridges, river valleys and small old villages.",
+    "country": "Lëtzebuerg",
+    "state": null,
+    "sky_quality": 21.23,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/starepark-petschent-putscheid-luxembourg/"
+  },
+  {
+    "name": "Eisenwurzen",
+    "latitude": 47.5906,
+    "longitude": 14.6358,
+    "designation_type": "International Dark Sky Reserve",
+    "description": "About 2,400 square kilometres of mountains and forest across Styria, Upper Austria and Lower Austria. Six protected areas and 20 municipalities look after it together, among them Gesäuse National Park.",
+    "country": "Österreich",
+    "state": "Steiermark",
+    "sky_quality": 21.91,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/eisenwurzen/"
+  },
+  {
+    "name": "Winton, Queensland",
+    "latitude": -22.38185,
+    "longitude": 143.0424,
+    "designation_type": "International Dark Sky Community",
+    "description": "An Outback town of about 1,100 people, surrounded by flat plains and mesas. It is known for dinosaur fossils and for its link to the song Waltzing Matilda.",
+    "country": "Australia",
+    "state": "Queensland",
+    "sky_quality": 21.33,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/winton-dark-sky-community/"
+  },
+  {
+    "name": "Old Snowmass, Colorado",
+    "latitude": 39.330238,
+    "longitude": -106.983272,
+    "designation_type": "International Dark Sky Community",
+    "description": "A quiet ranching valley near Aspen, at about 7,500 feet. County rules have kept most of the land open.",
+    "country": "United States",
+    "state": "Colorado",
+    "sky_quality": 21.89,
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/old-snowmass-colorado/"
+  },
+  {
+    "name": "Thorington Street, Suffolk",
+    "latitude": 51.981,
+    "longitude": 0.933,
+    "designation_type": "International Dark Sky Community",
+    "description": "A hamlet in the middle of Dedham Vale, on the Suffolk and Essex border. The people who live here have agreed to keep their outdoor lights low.",
+    "country": "United Kingdom",
+    "state": "England",
+    "sky_quality": 21.13,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/thorington-street-suffolk/"
+  },
+  {
+    "name": "Nossentiner/Schwinzer Heide",
+    "latitude": 53.614,
+    "longitude": 12.217,
+    "designation_type": "International Dark Sky Park",
+    "description": "Forest, lakes and peat bogs across 355 square kilometres of Mecklenburg, in north-east Germany, with only a few small villages.",
+    "country": "Deutschland",
+    "state": "Mecklenburg-Vorpommern",
+    "sky_quality": 21.84,
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/natur-und-sternenpark-nossentiner-schwinzer-heide/"
+  },
+  {
+    "name": "Observatory Park at Turner Farm",
+    "latitude": 38.99537,
+    "longitude": -77.31149,
+    "designation_type": "Urban Night Sky Place",
+    "description": "A public observatory in Great Falls, Virginia, about 16 miles from Washington, D.C. The land was once an Army site that played a part in developing GPS. A local astronomy society helps to run it.",
+    "country": "United States",
+    "state": "Virginia",
+    "sky_quality": 19.26,
+    "bortle_scale": 6,
+    "url": "https://darksky.org/places/observatory-park-at-turner-farm/"
+  },
+  {
+    "name": "Kyritz-Ruppiner Heide",
+    "latitude": 53.038194,
+    "longitude": 12.666314,
+    "designation_type": "International Dark Sky Park",
+    "description": "One of the largest unbroken heaths in Europe and one of the darkest places in Germany, north-west of Berlin. Only parts of it are open to visitors.",
+    "country": "Deutschland",
+    "state": "Brandenburg",
+    "sky_quality": 21.81,
+    "bortle_scale": 3,
+    "url": "https://darksky.org/places/kyrtiz-ruppiner-heath/"
+  },
+  {
+    "name": "Río Hurtado",
+    "latitude": -30.258,
+    "longitude": -70.668,
+    "designation_type": "International Dark Sky Community",
+    "description": "A valley of 22 small villages in the Andean foothills of the Coquimbo Region. The air is dry, and more than 300 nights a year are clear.",
+    "country": "Chile",
+    "state": "Región de Coquimbo",
+    "sky_quality": 21.94,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/rio-hurtado-chile/"
+  },
+  {
+    "name": "Chimney Rock National Monument",
+    "latitude": 37.164665,
+    "longitude": -107.311451,
+    "designation_type": "International Dark Sky Park",
+    "description": "Twin spires of rock above Ancestral Pueblo ruins about a thousand years old, between Bayfield and Pagosa Springs in south-west Colorado.",
+    "country": "United States",
+    "state": "Colorado",
+    "sky_quality": 21.97,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/chimney-rock-national-monument/"
+  },
+  {
+    "name": "Snow Canyon State Park",
+    "latitude": 37.203242,
+    "longitude": -113.640605,
+    "designation_type": "Urban Night Sky Place",
+    "description": "Red and white sandstone cliffs and black lava flows near St. George, Utah. The park covers 7,400 acres of desert.",
+    "country": "United States",
+    "state": "Utah",
+    "sky_quality": 21.17,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/snow-canyon-state-park/"
+  },
+  {
+    "name": "Black Mesa State Park",
+    "latitude": 36.842,
+    "longitude": -102.883,
+    "designation_type": "International Dark Sky Park",
+    "description": "High plains at the far end of the Oklahoma Panhandle, named after a mesa capped with black lava. It is a long way from any city, with pronghorn, bighorn sheep and golden eagles.",
+    "country": "United States",
+    "state": "Oklahoma",
+    "sky_quality": 22.0,
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/black-mesa-state-park/"
+  },
+  {
+    "name": "AlNufud",
+    "latitude": 28.92,
+    "longitude": 40.398,
+    "designation_type": "International Dark Sky Park",
+    "description": "A vast desert of red and orange dunes in northern Saudi Arabia, some of them 200 metres high. The park covers more than 13,000 square kilometres.",
+    "country": "السعودية",
+    "state": "منطقة الجوف",
+    "sky_quality": 21.99,
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/alnufud-itba/"
+  },
+  {
+    "name": "Caprock Canyons State Park",
+    "latitude": 34.410678,
+    "longitude": -101.05322,
+    "designation_type": "International Dark Sky Park",
+    "description": "Red rock canyons where the high plains of the Texas Panhandle drop away, near the small town of Quitaque. More than 15,000 acres.",
+    "country": "United States",
+    "state": "Texas",
+    "sky_quality": 21.96,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/caprock-canyons-state-park-texas/"
+  },
+  {
+    "name": "Huanglong",
+    "latitude": 32.746,
+    "longitude": 103.749,
+    "designation_type": "International Dark Sky Park",
+    "description": "Travertine pools, glaciers and old temples in the mountains of northern Sichuan, a World Heritage Site. The darkest part is at around 4,000 metres, so take the altitude seriously.",
+    "country": "中国",
+    "state": "四川省",
+    "sky_quality": 21.98,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/huanglong-international-dark-sky-park/"
+  },
+  {
+    "name": "ARTIS Park",
+    "latitude": 52.36604,
+    "longitude": 4.916532,
+    "designation_type": "Urban Night Sky Place",
+    "description": "A zoo in the centre of Amsterdam, open since 1838. It keeps its grounds dark at night, which makes it a gap in the lights of the city.",
+    "country": "Nederland",
+    "state": "Noord-Holland",
+    "sky_quality": 18.45,
+    "bortle_scale": 7,
+    "url": "https://darksky.org/places/artis-park/"
+  },
+  {
+    "name": "Naseby",
+    "latitude": -45.025956,
+    "longitude": 170.145404,
+    "designation_type": "International Dark Sky Community",
+    "description": "An old gold-mining town of about 150 people in Central Otago, with forest around it. It was the first Dark Sky Community in New Zealand.",
+    "country": "New Zealand / Aotearoa",
+    "state": "Otago",
+    "sky_quality": 21.99,
+    "bortle_scale": 1,
+    "url": "https://darksky.org/places/naseby-new-zealand/"
+  },
+  {
+    "name": "Lapalala Wilderness Nature Reserve",
+    "latitude": -23.81,
+    "longitude": 28.31,
+    "designation_type": "International Dark Sky Park",
+    "description": "Savanna and river valleys in the Waterberg of Limpopo, covering more than 48,000 hectares. Elephants, lions and both kinds of rhino live here.",
+    "country": "South Africa",
+    "state": "Limpopo",
+    "sky_quality": 21.98,
+    "bortle_scale": 2,
+    "url": "https://darksky.org/places/lapalala-wilderness-nature-reserve/"
+  },
+  {
+    "name": "Breckenridge, Colorado",
+    "latitude": 39.48,
+    "longitude": -106.05,
+    "designation_type": "International Dark Sky Community",
+    "description": "A ski town at 9,600 feet below the Tenmile Range, about 80 miles from Denver, with national forest all around it.",
+    "country": "United States",
+    "state": "Colorado",
+    "sky_quality": 21.46,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/town-of-breckenridge-colorado/"
+  },
+  {
+    "name": "Liberty Hill, Texas",
+    "latitude": 30.667152,
+    "longitude": -97.92646,
+    "designation_type": "International Dark Sky Community",
+    "description": "A growing town in the Hill Country north-west of Austin. Its residents started a campaign in 2020 to protect their view of the stars.",
+    "country": "United States",
+    "state": "Texas",
+    "sky_quality": 20.67,
+    "bortle_scale": 4,
+    "url": "https://darksky.org/places/liberty-hill-texas/"
   }
 ]

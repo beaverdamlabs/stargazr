@@ -51,7 +51,7 @@ export const Places: React.FC<PlacesProps> = ({ date, places, conditions, bestPl
                 <p style={{ margin: 0, fontSize: 14 }}>
                   {certification(place.designation_type).about} Bortle {place.bortle_scale}, {skyWords(place.bortle_scale)}.
                 </p>
-                <p className={`muted${full ? '' : ' clamp-3'}`} style={{ margin: '10px 0 0', fontSize: 14, lineHeight: 1.6 }}>
+                <p className={`muted${full || place.description.length <= 260 ? '' : ' clamp-3'}`} style={{ margin: '10px 0 0', fontSize: 14, lineHeight: 1.6 }}>
                   {place.description}
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0 24px', marginTop: 4, fontSize: 14 }}>
@@ -62,6 +62,7 @@ export const Places: React.FC<PlacesProps> = ({ date, places, conditions, bestPl
                     <button type="button" className="link" onClick={() => onHourByHour(i)}>Hour by hour</button>
                   )}
                   <a className="link" href={directionsUrl(place)} target="_blank" rel="noopener noreferrer">Directions</a>
+                  {place.url && <a className="link" href={place.url} target="_blank" rel="noopener noreferrer">DarkSky page</a>}
                 </div>
               </div>
             )}

@@ -142,6 +142,7 @@ export const NightPage: React.FC<NightPageProps> = ({ date, place, conditions: c
         <p className="muted" style={{ margin: '16px 0 0', maxWidth: 600, fontSize: 15, lineHeight: 1.65 }}>{place.description}</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px 24px', marginTop: 8, fontSize: 15 }}>
           <a className="link" href={directionsUrl(place)} target="_blank" rel="noopener noreferrer">Directions</a>
+          {place.url && <a className="link" href={place.url} target="_blank" rel="noopener noreferrer">DarkSky page</a>}
           <span className="muted" style={{ fontVariantNumeric: 'tabular-nums' }}>
             {Math.abs(place.latitude).toFixed(4)}° {place.latitude >= 0 ? 'N' : 'S'}, {Math.abs(place.longitude).toFixed(4)}° {place.longitude >= 0 ? 'E' : 'W'}
           </span>
